@@ -48,7 +48,7 @@ function Citas() {
       <div className="hd">
         <div>
           <div className="hd-sub">{fechaLarga(fecha)}</div>
-          <div className="hd-t">{esHoy ? `Hola, ${sesion?.nombre ?? ''} 👋` : 'Citas'}</div>
+          <div className="hd-t">{esHoy ? `Hola, ${sesion?.nombre ?? ''}` : 'Citas'}</div>
         </div>
         <button className="hd-ic" aria-label="Notificaciones" onClick={() => mostrar('No tienes notificaciones nuevas')}>
           <Icon name="bell" size={20} />
